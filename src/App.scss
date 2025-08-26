@@ -1,0 +1,42 @@
+// Variables
+$gradient-primary: #667eea;
+$gradient-secondary: #764ba2;
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+// Mixins
+@mixin full-dimensions {
+  width: 100%;
+  height: 100%;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Reset global styles
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  @include full-dimensions;
+  font-family: $font-family;
+}
+
+#root {
+  @include full-dimensions;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  @include full-dimensions;
+  min-height: 100vh;
+  background: linear-gradient(135deg, $gradient-primary 0%, $gradient-secondary 100%);
+  background-attachment: fixed;
+  @include flex-center;
+}

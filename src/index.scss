@@ -1,0 +1,114 @@
+// Variables
+$font-family-primary: system-ui, Avenir, Helvetica, Arial, sans-serif;
+$font-family-secondary: inherit;
+$line-height: 1.5;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+
+// Colors
+$color-text-primary: rgba(255, 255, 255, 0.87);
+$color-text-secondary: #213547;
+$color-background-dark: #242424;
+$color-background-light: #ffffff;
+$color-link-primary: #646cff;
+$color-link-hover: #535bf2;
+$color-link-light: #747bff;
+$color-button-dark: #1a1a1a;
+$color-button-light: #f9f9f9;
+$color-border: transparent;
+$color-border-hover: #646cff;
+
+// Dimensions
+$min-width: 320px;
+$min-height: 100vh;
+$border-radius: 8px;
+$outline-width: 4px;
+
+// Transitions
+$transition-duration: 0.25s;
+
+// Mixins
+@mixin button-base {
+  border-radius: $border-radius;
+  border: 1px solid $color-border;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: $font-weight-medium;
+  font-family: $font-family-secondary;
+  cursor: pointer;
+  transition: border-color $transition-duration;
+}
+
+@mixin flex-center {
+  display: flex;
+  place-items: center;
+  min-width: $min-width;
+  min-height: $min-height;
+}
+
+// Root styles
+:root {
+  font-family: $font-family-primary;
+  line-height: $line-height;
+  font-weight: $font-weight-normal;
+  color: $color-text-primary;
+  background-color: $color-background-dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Link styles
+a {
+  font-weight: $font-weight-medium;
+  color: $color-link-primary;
+  text-decoration: inherit;
+  
+  &:hover {
+    color: $color-link-hover;
+  }
+}
+
+// Body styles
+body {
+  margin: 0;
+  @include flex-center;
+}
+
+// Heading styles
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+// Button styles
+button {
+  @include button-base;
+  background-color: $color-button-dark;
+  
+  &:hover {
+    border-color: $color-border-hover;
+  }
+  
+  &:focus,
+  &:focus-visible {
+    outline: $outline-width auto -webkit-focus-ring-color;
+  }
+}
+
+// Light theme
+@media (prefers-color-scheme: light) {
+  :root {
+    color: $color-text-secondary;
+    background-color: $color-background-light;
+  }
+  
+  a:hover {
+    color: $color-link-light;
+  }
+  
+  button {
+    background-color: $color-button-light;
+  }
+}
