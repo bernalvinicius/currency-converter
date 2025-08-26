@@ -4,7 +4,7 @@ A simple and modern currency converter built with React, TypeScript, and Vite, u
 
 ## Why?
 
-This project is part of the selection process for [Hays]https://www.hays.com.br/). It involves developing a frontend application currency Converter using ReactJS and TypeScript.
+This project is part of the selection process for [Hays](https://www.hays.com.br/). It involves developing a frontend application currency Converter using ReactJS and TypeScript.
 
 ![Application Screenshots](https://i.imgur.com/SNIeFQ8.png)
 
