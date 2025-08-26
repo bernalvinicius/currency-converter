@@ -1,8 +1,14 @@
-# Currency Converter
+# Hays Assessment - Currency Converter
 
 A simple and modern currency converter built with React, TypeScript, and Vite, using the free API from [Currencyapi](https://currencyapi.com/).
 
-## 🚀 Features
+## Why?
+
+This project is part of the selection process for [Hays]https://www.hays.com.br/). It involves developing a frontend application currency Converter using ReactJS and TypeScript.
+
+![Application Screenshots](https://i.imgur.com/SNIeFQ8.png)
+
+## Features
 
 - **Currency Selection**: Choose from over 170 available currencies
 - **Real-time Conversion**: Get current exchange rates
@@ -11,24 +17,24 @@ A simple and modern currency converter built with React, TypeScript, and Vite, u
 - **Form Validation**: Clear error messages and real-time validation
 - **Swap Button**: Easily swap source and target currencies
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **React 18** with TypeScript
 - **Vite** for build and development
 - **SCSS** for advanced styling
 - **Currencyapi** for currency data and exchange rates
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Node.js 16+ 
 - npm or yarn
 - API key from [Currencyapi](https://currencyapi.com/)
 
-## 🔧 Installation
+## Installation
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/bernalvinicius/currency-converter.git
    cd currency-converter
    ```
 
@@ -56,14 +62,14 @@ A simple and modern currency converter built with React, TypeScript, and Vite, u
 5. **Open in browser**
    - Access `http://localhost:5173`
 
-## 🔑 How to get the API key
+## How to get the API key
 
 1. Visit [Currencyapi](https://currencyapi.com/)
 2. Create a free account
 3. Get your API key
 4. Add the key to the `.env` file
 
-## 📱 How to use
+## How to use
 
 1. **Select the source currency** in the "From Currency" field
 2. **Select the target currency** in the "To Currency" field
@@ -72,7 +78,7 @@ A simple and modern currency converter built with React, TypeScript, and Vite, u
 5. **Click "Convert"** to perform the conversion
 6. **Use the "⇄" button** to quickly swap currencies
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 src/
@@ -89,14 +95,14 @@ src/
 └── main.tsx                     # Entry point
 ```
 
-## 🚀 Available Scripts
+## Available Scripts
 
 - `npm run dev` - Starts development server
 - `npm run build` - Creates production build
 - `npm run preview` - Previews production build
 - `npm run lint` - Runs the linter
 
-## 🌟 Technical Features
+## Technical Features
 
 - **TypeScript**: Static typing for greater security
 - **Custom Hooks**: Reusable and organized logic
@@ -105,7 +111,7 @@ src/
 - **Responsive**: Design that adapts to different screen sizes
 - **Accessibility**: Appropriate labels and semantic structure
 
-## 📝 Test Requirements
+## Test Requirements
 
 ✅ **Built with React + TypeScript**  
 ✅ **"From" and "To" currency selectors**  
@@ -118,19 +124,3 @@ src/
 ✅ **API error handling**  
 ✅ **Responsive and modern interface**  
 ✅ **No component libraries used**  
-
-## 🤝 Contributing
-
-1. Fork the project
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
-
-## 🆘 Support
-
-If you encounter any issues or have questions, please open an issue in the repository.

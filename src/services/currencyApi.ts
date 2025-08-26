@@ -1,7 +1,7 @@
 import type { Currency } from '../types';
 
 const API_BASE = 'https://api.currencyapi.com/v3';
-// const API_KEY = import.meta.env.VITE_CURRENCY_API_KEY;
+const API_KEY = import.meta.env.VITE_CURRENCY_API_KEY;
 
 // API Response Types
 interface CurrencyApiResponse {
